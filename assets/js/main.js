@@ -10,8 +10,8 @@
 const CONFIG = {
   github: 'https://github.com/lucas1vs',
   linkedin: 'https://www.linkedin.com/in/lucasdomingosdev/',
-  // Preencha para exibir o e-mail na seção de contato, ex.: 'lucas@exemplo.com'
-  email: '',
+  // Vazio, o e-mail some da seção de contato
+  email: 'domingoslucas81@gmail.com',
 };
 
 // Mapa de arquitetura do painel do topo, montado a partir da estrutura real de cada repositório.
